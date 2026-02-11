@@ -1,0 +1,12 @@
+[
+    {
+        "Id": "001",
+        "Name": "mahi",
+        "Grade": "A"
+    },
+    {
+        "Id": "002",
+        "Name": "Taki",
+        "Grade": "A-"
+    }
+]
